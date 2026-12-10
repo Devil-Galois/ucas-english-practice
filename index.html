@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#234f46">
+  <meta name="description" content="按硕士学位英语机考样题分类的练习站。431 条原题、2024 春样题与 570 个学术词汇，支持错题复习和本地进度保存。">
+  <title>学位英语 · 练习室</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <aside class="sidebar" aria-label="主导航">
+    <a class="brand" href="#home"><span class="brand-symbol" aria-hidden="true">a<span>e</span></span><span>学位英语<small>THE PRACTICE ROOM</small></span></a>
+    <div class="sidebar-label">我的学习空间</div>
+    <nav id="navigation">
+      <a href="#home" data-nav="home"><span aria-hidden="true">◫</span>学习总览</a>
+      <a href="#bank" data-nav="bank"><span aria-hidden="true">▤</span>全部题目<span class="nav-count">452</span></a>
+      <a href="#wrong" data-nav="wrong"><span aria-hidden="true">↺</span>错题复习<span class="nav-count" id="wrong-count">0</span></a>
+      <a href="#favorites" data-nav="favorites"><span aria-hidden="true">☆</span>我的收藏<span class="nav-count" id="favorite-count">0</span></a>
+      <a href="#vocabulary" data-nav="vocabulary"><span aria-hidden="true">Aa</span>学术词汇<span class="nav-count">570</span></a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="source-note"><span class="status-dot"></span> 原题练习 · 自动保存<small>学习记录保存在当前浏览器</small></div>
+      <a href="#sources" data-nav="sources">材料与教材入口 <span aria-hidden="true">↗</span></a>
+      <a href="#settings" data-nav="settings">数据备份与设置 <span aria-hidden="true">⚙</span></a>
+    </div>
+  </aside>
+  <div class="shell">
+    <header class="topbar"><div><span class="topbar-mark"></span> UCAS <span class="topbar-divider">/</span> 硕士学位英语</div><span class="topbar-right">一点积累，一点进步 <span aria-hidden="true">✳</span></span></header>
+    <main id="main" tabindex="-1"></main>
+    <footer>学位英语 · 个人练习室 <span>题型依据 2024 春机考样题 · 非官方练习工具</span></footer>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="word-dialog"><div class="dialog-header"><span>词汇速查</span><button type="button" id="close-word" class="icon-button" aria-label="关闭查词">×</button></div><div id="word-dialog-content"></div></dialog>
+  <noscript><p class="noscript">请启用 JavaScript 以使用刷题与进度保存功能。原始样题 PDF 可在你的本地材料目录查看。</p></noscript>
+</body>
+</html>

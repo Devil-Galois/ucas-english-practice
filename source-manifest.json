@@ -1,0 +1,39 @@
+{
+  "built": "2026-12-10",
+  "sources": [
+    {
+      "name": "国科大英语慕课题库_扩充核验版.xlsx",
+      "sha256": "2367ff4b4ac0ab93aab8783bfb7e7ec55e8f3dcc8b959ef54d50c69963cb8938"
+    },
+    {
+      "name": "学术词汇570词_中文释义与学术搭配.pdf",
+      "sha256": "0d9caa4bdd58793248593d2715803f39d5ef7a84dd8dd516850392fab1f3af11"
+    },
+    {
+      "name": "硕士学位英语机考测验样题.pdf",
+      "sha256": "1d31c498e9bb581ed89980da6278df94a0be3c6f49c9f5f965c83ce0739b86f9"
+    }
+  ],
+  "questionCount": 452,
+  "xlsxCount": 431,
+  "sampleCards": 21,
+  "sampleAnswerSlots": 25,
+  "vocabularyCount": 570,
+  "categories": {
+    "ordering": 16,
+    "cloze": 47,
+    "reading": 162,
+    "vocabulary": 227
+  },
+  "reclassified": [
+    "Q160",
+    "Q165",
+    "Q279"
+  ],
+  "notes": [
+    "题库题干、选项和答案保留原文件，包括原有 OCR 拼写。",
+    "样题下划线答案还原为空格；排序 16–20 合并为一组。",
+    "不从词汇表生成新题。",
+    "联网材料仅作为教材／原作阅读入口，不新增题目，不补造全文。"
+  ]
+}
